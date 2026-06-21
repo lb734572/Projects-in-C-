@@ -1,0 +1,7 @@
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\bin\Debug\Conversor.exe.config
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\bin\Debug\Conversor.exe
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\bin\Debug\Conversor.pdb
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\obj\Debug\Conversor.csproj.AssemblyReference.cache
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\obj\Debug\Conversor.csproj.CoreCompileInputs.cache
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\obj\Debug\Conversor.exe
+C:\Users\lb7345\source\repos\Projects-in-C-.git\Conversor\Conversor\obj\Debug\Conversor.pdb
