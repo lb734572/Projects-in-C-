@@ -31,27 +31,29 @@ namespace Conversor
             double.TryParse(Console.ReadLine(), out double resposta);
             Console.Clear();
 
-            if(resposta == 1)
+            if (resposta == 1)
             {
                 Console.WriteLine("Digite a temperatura(C°): ");
                 double.TryParse(Console.ReadLine(), out double TempC);
                 Console.Clear();
 
-                double Celseus = TempC * 9 / 5 + 32;
-               
+                double Celseus = (9/5) * TempC + 32;
+
                 Console.WriteLine($"A temperatura em F° é: {Celseus:f2}");
                 Console.ReadKey();
+                Console.Clear();
             }
-            else if(resposta == 2)
+            else if (resposta == 2)
             {
                 Console.WriteLine("Digite a temparatura(F°): ");
                 double.TryParse(Console.ReadLine(), out double TempF);
                 Console.Clear();
 
-                double Fahrenheit = (TempF - 32) * 9 / 5;
+                double Fahrenheit = (9/5)*(TempF - 32) ;
 
                 Console.WriteLine($"A tempetura em C° é: {Fahrenheit}");
                 Console.ReadKey();
+                Console.Clear();
             }
 
             return resposta;
@@ -84,10 +86,11 @@ namespace Conversor
                 double.TryParse(Console.ReadLine(), out double milhas);
                 Console.Clear();
 
-                double km = milhas * 1.60934;
+                double km = milhas / 1000;
 
-                Console.WriteLine($"A distância em KM é: {km:f2}");
+                Console.WriteLine($"A distância em KM é: {km:f1}");
                 Console.ReadKey();
+                Console.Clear();
             }
 
             return resposta;
@@ -103,7 +106,7 @@ namespace Conversor
             double.TryParse(Console.ReadLine(), out double resposta);
             Console.Clear();
 
-            if(resposta == 1)
+            if (resposta == 1)
             {
                 Console.WriteLine("Digite o peso(Kg): ");
                 double.TryParse(Console.ReadLine(), out double kg);
@@ -113,8 +116,9 @@ namespace Conversor
 
                 Console.WriteLine($"O peso em G é: {g}");
                 Console.ReadKey();
+                Console.Clear();
             }
-            else if(resposta == 2)
+            else if (resposta == 2)
             {
                 Console.WriteLine("Digite o peso(G): ");
                 double.TryParse(Console.ReadLine(), out double g);
@@ -124,6 +128,7 @@ namespace Conversor
 
                 Console.WriteLine($"O peso em G é: {kg}");
                 Console.ReadKey();
+                Console.Clear();
             }
 
             return resposta;
@@ -143,7 +148,6 @@ namespace Conversor
                 {
                     case 1:
                         FuncaoTemperatura();
-                        Console.Clear();
                         break;
 
                     case 2:
@@ -155,6 +159,12 @@ namespace Conversor
                         break;
 
                     case 4:
+                        Console.ForegroundColor = ConsoleColor.Blue;
+                        Console.WriteLine("Obrigado pela atenção!");
+                        Console.ResetColor();                    
+                        Console.ReadKey();
+                        Console.Clear();
+                        continuar = false;
                         break;
 
                     default:
