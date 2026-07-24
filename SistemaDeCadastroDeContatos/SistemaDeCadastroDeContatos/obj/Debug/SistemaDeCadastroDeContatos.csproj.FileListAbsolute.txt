@@ -1,0 +1,7 @@
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\bin\Debug\SistemaDeCadastroDeContatos.exe.config
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\bin\Debug\SistemaDeCadastroDeContatos.exe
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\bin\Debug\SistemaDeCadastroDeContatos.pdb
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\obj\Debug\SistemaDeCadastroDeContatos.csproj.AssemblyReference.cache
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\obj\Debug\SistemaDeCadastroDeContatos.csproj.CoreCompileInputs.cache
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\obj\Debug\SistemaDeCadastroDeContatos.exe
+C:\Users\lb734572\source\repos\SistemaDeCadastroDeContatos\SistemaDeCadastroDeContatos\obj\Debug\SistemaDeCadastroDeContatos.pdb
