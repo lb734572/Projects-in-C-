@@ -1,0 +1,7 @@
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\bin\Debug\SistemadeControledeEstoue.exe.config
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\bin\Debug\SistemadeControledeEstoue.exe
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\bin\Debug\SistemadeControledeEstoue.pdb
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\obj\Debug\SistemadeControledeEstoue.csproj.AssemblyReference.cache
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\obj\Debug\SistemadeControledeEstoue.csproj.CoreCompileInputs.cache
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\obj\Debug\SistemadeControledeEstoue.exe
+C:\Users\lb734572\source\repos\SistemadeControledeEstoue\SistemadeControledeEstoue\obj\Debug\SistemadeControledeEstoue.pdb
